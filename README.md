@@ -4,7 +4,7 @@
 1. **Download & Install:**
    * **Option A (Automatic via PowerShell):** Open PowerShell and run:
      ```powershell
-     irm [https://raw.githubusercontent.com/kahmed06/NYIT-ETEC310-Software-setup/main/install_windows.ps1](https://raw.githubusercontent.com/kahmed06/NYIT-ETEC310-Software-setup/main/install_windows.ps1) | iex
+     irm https://raw.githubusercontent.com/kahmed06/NYIT-ETEC310-Software-setup/main/install_windows.ps1 | iex
      ```
    * **Option B (Manual):** Click **Releases** on the right side of this GitHub page, download `sdrpp_windows_x64.zip` and `zadig-2.9.exe`, and extract `sdrpp_windows_x64.zip` into `C:\SDRPP`.
 
